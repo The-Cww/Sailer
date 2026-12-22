@@ -1,0 +1,26 @@
+# Unity 自动生成目录
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+
+# IDE / 系统文件
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.userprefs
+.DS_Store
+Thumbs.db
+
+# 构建产物
+*.exe
+*.dll
+*.pdb
+*.apk
+*.aab
