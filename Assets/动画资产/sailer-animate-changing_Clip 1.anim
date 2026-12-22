@@ -97,7 +97,7 @@ AnimationClip:
     intParameter: 0
     messageOptions: 0
   - time: 1.2
-    functionName: "\u70B9\u5355\u6846\u5F00\u542F"
+    functionName: "\u70B9\u5355\u5F00\u5173\u5F00\u542F"
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0

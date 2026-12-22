@@ -1016,10 +1016,6 @@ MonoBehaviour:
   - {fileID: 689099423}
   "\u52A8\u753B": {fileID: 689099419}
   "\u95EA\u5149\u603B\u63A7": {fileID: 1391055743}
-  "\u95EA\u5149\u52A8\u753B":
-  - {fileID: 1239163153}
-  - {fileID: 1234444794}
-  - {fileID: 1276635831}
 --- !u!95 &689099419
 Animator:
   serializedVersion: 5
@@ -1856,29 +1852,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 0a32a6baeb6589649bd5297e03023eed, type: 3}
   m_PrefabInstance: {fileID: 591683972}
   m_PrefabAsset: {fileID: 0}
---- !u!95 &1234444794 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 1160356261127867848, guid: 0a32a6baeb6589649bd5297e03023eed, type: 3}
-  m_PrefabInstance: {fileID: 591683972}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1239163152 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 0a32a6baeb6589649bd5297e03023eed, type: 3}
   m_PrefabInstance: {fileID: 780576030}
   m_PrefabAsset: {fileID: 0}
---- !u!95 &1239163153 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 1160356261127867848, guid: 0a32a6baeb6589649bd5297e03023eed, type: 3}
-  m_PrefabInstance: {fileID: 780576030}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1276635830 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 0a32a6baeb6589649bd5297e03023eed, type: 3}
-  m_PrefabInstance: {fileID: 358751371}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &1276635831 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 1160356261127867848, guid: 0a32a6baeb6589649bd5297e03023eed, type: 3}
   m_PrefabInstance: {fileID: 358751371}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1319297767

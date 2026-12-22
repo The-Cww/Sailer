@@ -107,7 +107,7 @@ AnimationClip:
   m_HasMotionFloatCurves: 0
   m_Events:
   - time: 0
-    functionName: "\u70B9\u5355\u6846\u5173\u95ED"
+    functionName: "\u70B9\u5355\u5F00\u5173\u5173\u95ED"
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
