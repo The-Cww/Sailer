@@ -8,6 +8,8 @@ public class 自动售货机控制代码 : MonoBehaviour
     public BoxCollider2D 投币框, 取货框;
     [SerializeField] private BoxCollider2D[] 商品框 = new BoxCollider2D[8];
     public Animator 动画;
+    [SerializeField] private GameObject 闪光总控;
+    [SerializeField] private Animator[] 闪光动画 = new Animator[3];
     private const int 投币动画 = -2;
     private const int 取货动画 = -1;
     private const int 清除动画信号 = 0;
@@ -36,6 +38,7 @@ public class 自动售货机控制代码 : MonoBehaviour
     }
     private void 处理点击(Collider2D 点击)
     {
+        if (点击 == null && 投币框.enabled == true) 开启闪光();
         if (点击 == null) return;
         if (点击 == 投币框) { 动画.SetInteger("状态", 投币动画); return; }
         if (点击 == 取货框) { 动画.SetInteger("状态", 取货动画); return; }
@@ -61,4 +64,12 @@ public class 自动售货机控制代码 : MonoBehaviour
     public void 取货框关闭(){ 取货框.enabled = false; }
 
     public void 回归常态(){ 动画.SetInteger("状态", 清除动画信号); }
+    private void 开启闪光()
+    {
+        if (闪光总控 == null) return;
+        闪光总控.SetActive(true);
+        CancelInvoke(nameof(关闭闪光));
+        Invoke(nameof(关闭闪光), 1.2f);
+    }
+    private void 关闭闪光() { 闪光总控.SetActive(false); }
 }
