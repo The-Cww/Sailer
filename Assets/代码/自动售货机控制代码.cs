@@ -41,7 +41,7 @@ public class 自动售货机控制代码 : MonoBehaviour
     {
         if (点击 == null) return;
         if (商品框.Contains(点击) && 投币框.enabled == true) 开启闪光();
-        if (点击 == 投币框) { 动画.SetInteger("状态", 投币动画); return; }
+        if (点击 == 投币框) { 动画.SetInteger("状态", 投币动画); 闪光总控.SetActive(false); return; }
         if (点击 == 取货框) { 动画.SetInteger("状态", 取货动画); return; }
         for (int i=0;i<商品框.Length;i++)
         {
